@@ -30,10 +30,35 @@
 - Designed **secure token-based authentication** for provider nodes  
 - Implemented **real-time streaming + live network stats** using WebSockets  
 - Developed **provider analytics dashboard** (earnings, job history, usage insights)  
-- Features a **premium glassmorphic UI** with real-time updates  
+- Features a **premium glassmorphic UI** with real-time updates
+- **Tech:** Python, Django, DRF, React, TypeScript, PostgreSQL, WebSockets, AsyncIO, Ollama
 
 🔗 Live: https://gpu-connect.vercel.app/login  
 💻 Code: https://github.com/Himesh-29/GPUConnect  
+
+---
+
+### 🎬 InstaReelRAG (Ongoing)
+- Production-grade **multimodal RAG system** enabling natural-language semantic search over Instagram Reels
+- Engineered a **hybrid retrieval pipeline** combining CLIP visual embeddings, Whisper audio transcription, BM25 keyword search, and ChromaDB vector indexing
+- Accelerated query precision with **GPU-accelerated cross-encoder re-ranking** and grounded video timestamp citations
+- Built-in **content safety guardrails** and automated **CI/CD deployment pipelines** via GitHub Actions
+- Containerized and deployed on an **Oracle Cloud Infrastructure (OCI) VM** for scalable inference
+- **Tech:** Python, PyTorch, CLIP, Whisper, ChromaDB, BM25, OpenCV, Gradio, CUDA, Docker, GitHub Actions
+
+💻 Code: https://github.com/Himesh-29/InstaReelRAG  
+
+---
+
+### ⚡ Smart File Transfer (2.5K+ Downloads) (Ongoing)
+- Published **open-source Windows CLI/GUI utility** on PyPI for intelligent, high-speed OneDrive project backups—reaching **2,500+ downloads**
+- Automatically detects **15+ technology stacks** and filters out **100+ heavy build and dependency artifacts** (e.g., `node_modules`, `venv`, `.git`, build caches) to dramatically cut transfer size and sync time
+- Engineered **concurrent multithreaded file transfers** for maximized I/O throughput on large multi-repo workspaces
+- Packaged as a standalone executable via **PyInstaller** alongside a native Python GUI for zero-friction usability
+- **Tech:** Python, Multithreading, PyInstaller, GUI Development, File Systems, PyPI
+
+📦 PyPI: https://pypi.org/project/onedrive-smart-transfer/  
+💻 Code: https://github.com/Himesh-29/onedrive-smart-transfer  
 
 ---
 
@@ -41,6 +66,7 @@
 - Real-time handwritten digit classification web app  
 - 97%+ accuracy deep learning model  
 - Live canvas input + prediction visualization  
+- **Tech:** Python, TensorFlow/Keras, Streamlit, NumPy, OpenCV, PIL
 
 🔗 Live: https://mnist-project-himesh.streamlit.app  
 💻 Code: https://github.com/Himesh-29/MNIST-Project  
@@ -51,9 +77,10 @@
 - AI-powered recipe + nutrition analyzer  
 - Uses RAG + LLM + FAISS pipeline  
 - Semantic search + intelligent caching  
+- **Tech:** Python, Streamlit, FAISS, SentenceTransformers, Llama 3.1, LangChain, RAG
 
 🔗 Live: https://multimodal-food-analyzer-himesh.streamlit.app/  
-💻 Code: https://github.com/Himesh-29/Multimodal-Food-Analyzer  
+💻 Code: https://github.com/Himesh-29/Multimodal-Food-Analyzer
 
 ---
 

@@ -92,23 +92,9 @@
 
 ---
 
-## 📈 Activity Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Himesh-29&theme=react-dark"/>
-</p>
-
----
-
 ## 🧠 LeetCode Stats
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/himesh_29?theme=dark&font=Baloo"/>
-</p>
-
----
-
-## 🏆 Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Himesh-29&theme=algolia&margin-w=10"/>
 </p>
 
 ---

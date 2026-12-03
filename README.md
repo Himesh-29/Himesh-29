@@ -32,7 +32,7 @@
 - Developed **provider analytics dashboard** (earnings, job history, usage insights)  
 - Features a **premium glassmorphic UI** with real-time updates  
 
-🔗 Live: https://gpu-connect.vercel.app/login
+🔗 Live: https://gpu-connect.vercel.app/login  
 💻 Code: https://github.com/Himesh-29/GPUConnect  
 
 ---

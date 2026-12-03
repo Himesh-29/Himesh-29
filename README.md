@@ -107,7 +107,7 @@
 
 ## 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,python,java,react,nodejs,express,mongodb,flutter,django,bootstrap,git" />
+  <img src="https://skillicons.dev/icons?i=python,django,grafana,prometheus,jenkins,azure,docker,kubernetes,terraform,java,c,react,nodejs,npm,express,mongodb,js,typescript,vite,postman,redis,spring,sklearn,tensorflow,rust,flutter,django,bootstrap,git,github,linux,ubuntu" />
 </p>
 
 ---

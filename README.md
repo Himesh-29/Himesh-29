@@ -116,6 +116,7 @@
 <p align="center">
   <img width="48.5%" src="http://github-readme-streak-stats.herokuapp.com?user=himesh-29&theme=react&border=61DAFB&fire=DDB80F"/>
 </p>
+<figure><embed src="https://wakatime.com/share/@674318a5-34a8-4d74-89fd-1efbfd95fab5/502de1a8-5afd-4e00-819b-a583d158544d.svg"></embed>
 
 ---
 

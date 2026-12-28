@@ -13,7 +13,7 @@
 ---
 
 ## 👨‍💻 About Me
-- 🎓 MNIT Jaipur (CSE)
+- 🎓 Master's in Machine Learning, Data Science and Artificial Intelligence (Macadamia) @Aalto University | Bachelor of Technology in Computer Science and Engineering @MNIT Jaipur
 - 💻 Full Stack Developer (MERN)
 - 📱 Flutter App Developer
 - 🤖 Exploring Machine Learning & AI

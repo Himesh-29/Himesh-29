@@ -37,7 +37,7 @@
 
 ---
 
-### 🎬 InstaReelRAG (Ongoing)
+### 🎬 InstaReelRAG (July 2026 - Aug 2026)
 - Production-grade **multimodal RAG system** enabling natural-language semantic search over Instagram Reels
 - Engineered a **hybrid retrieval pipeline** combining CLIP visual embeddings, Whisper audio transcription, BM25 keyword search, and ChromaDB vector indexing
 - Accelerated query precision with **GPU-accelerated cross-encoder re-ranking** and grounded video timestamp citations
@@ -61,17 +61,6 @@
 
 ---
 
-### 🧠 MNIST Digit Recognition
-- Real-time handwritten digit classification web app  
-- 97%+ accuracy deep learning model  
-- Live canvas input + prediction visualization  
-- **Tech:** Python, TensorFlow/Keras, Streamlit, NumPy, OpenCV, PIL
-
-🔗 Live: https://mnist-project-himesh.streamlit.app  
-💻 Code: https://github.com/Himesh-29/MNIST-Project  
-
----
-
 ### 🤖 Multimodal Food Analyzer
 - AI-powered recipe + nutrition analyzer  
 - Uses RAG + LLM + FAISS pipeline  
@@ -80,6 +69,17 @@
 
 🔗 Live: https://multimodal-food-analyzer-himesh.streamlit.app/  
 💻 Code: https://github.com/Himesh-29/Multimodal-Food-Analyzer
+
+---
+
+### 🧠 MNIST Digit Recognition
+- Real-time handwritten digit classification web app  
+- 97%+ accuracy deep learning model  
+- Live canvas input + prediction visualization  
+- **Tech:** Python, TensorFlow/Keras, Streamlit, NumPy, OpenCV, PIL
+
+🔗 Live: https://mnist-project-himesh.streamlit.app  
+💻 Code: https://github.com/Himesh-29/MNIST-Project  
 
 ---
 

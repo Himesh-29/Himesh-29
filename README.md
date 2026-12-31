@@ -14,10 +14,9 @@
 
 ## 👨‍💻 About Me
 - 🎓 Master's in Machine Learning, Data Science and Artificial Intelligence (Macadamia) @Aalto University | Bachelor of Technology in Computer Science and Engineering @MNIT Jaipur
-- 💻 Full Stack Developer (MERN)
-- 📱 Flutter App Developer
-- 🤖 Exploring Machine Learning & AI
-- 🧠 Sometimes exploring LeetCode
+- 💻 Full-Stack & Backend Engineer (Python, Django, React, Next.js, Node.js, PostgreSQL, MongoDB)
+- 🤖 Building AI & ML Systems — LLMs, RAG Pipelines & Computer Vision (PyTorch)
+- ☁️ Cloud & DevOps across Azure & GCP (4 certifications)
 
 ---
 
